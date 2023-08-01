@@ -1,5 +1,3 @@
-# Waveshaper
-
 $$
 \begin{align}
 \text{Let } x &= \text{input signal} \\
