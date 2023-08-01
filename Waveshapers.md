@@ -1,3 +1,11 @@
+Run an input signal to a function, like a mathematical function $f(x) = \text{...}$ where X-axis (the horizontal, left to right) is the input signal and the Y-axis (the vertical, down to up) is the output signal.
+
+[Wikipedia](https://en.wikipedia.org/wiki/Waveshaper)
+
+<div align="center">
+    The following is the variables for below:
+</div>
+
 $$
 \begin{align}
 \text{Let } x &= \text{Input signal} \\
