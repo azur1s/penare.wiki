@@ -1,6 +1,6 @@
 $$
 \begin{align}
-\text{Let } x &= \text{input signal} \\
+\text{Let } x &= \text{Input signal} \\
             A &= \text{"Function Parameter" slider}
 \end{align}
 $$
