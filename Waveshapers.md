@@ -9,7 +9,7 @@ $$
 
 ## Hard Clip
 <div align="center">
-    <div><img src="assets/hardclip.png" width="50%"/></div>
+    <div><img src="https://raw.githubusercontent.com/azur1s/penare/main/assets/g_hardclip.png" width="25%"/></div>
 </div>
 
 $$
@@ -18,7 +18,7 @@ $$
 
 ## Scaled Clip
 <div align="center">
-    <div><img src="assets/scaled.png" width="50%"/></div>
+    <div><img src="https://raw.githubusercontent.com/azur1s/penare/main/assets/g_scaled.png" width="25%"/></div>
     Blue dotted line is the <a name="hard-clip">Hard Clip</a> function
 </div>
 
@@ -28,7 +28,7 @@ $$
 
 ## 2Tanh
 <div align="center">
-    <div><img src="assets/2tanh.png" width="50%"/></div>
+    <div><img src="https://raw.githubusercontent.com/azur1s/penare/main/assets/g_2tanh.png" width="25%"/></div>
 </div>
 
 $$
@@ -37,7 +37,7 @@ $$
 
 ## Repiprocal
 <div align="center">
-    <div><img src="assets/reciprocal.png" width="50%"/></div>
+    <div><img src="https://raw.githubusercontent.com/azur1s/penare/main/assets/g_reciprocal.png" width="25%"/></div>
 </div>
 
 $$
@@ -61,7 +61,7 @@ $$
 
 ## Tanh2Atanh
 <div align="center">
-    <div><img src="assets/tanh2atanh.png" width="50%"/></div>
+    <div><img src="https://raw.githubusercontent.com/azur1s/penare/main/assets/g_tanh2atanh.png" width="25%"/></div>
 </div>
 
 $$
