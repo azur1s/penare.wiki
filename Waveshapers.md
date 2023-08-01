@@ -1,0 +1,74 @@
+# Waveshaper
+
+$$
+\begin{align}
+\text{Let } x &= \text{input signal} \\
+            A &= \text{"Function Parameter" slider}
+\end{align}
+$$
+
+## Hard Clip
+<div align="center">
+    <div><img src="assets/hardclip.png" width="50%"/></div>
+</div>
+
+$$
+max(min(x, A), -A)
+$$
+
+## Scaled Clip
+<div align="center">
+    <div><img src="assets/scaled.png" width="50%"/></div>
+    Blue dotted line is the <a name="hard-clip">Hard Clip</a> function
+</div>
+
+$$
+HardClip(x * A)
+$$
+
+## 2Tanh
+<div align="center">
+    <div><img src="assets/2tanh.png" width="50%"/></div>
+</div>
+
+$$
+tanh(2x) * A
+$$
+
+## Repiprocal
+<div align="center">
+    <div><img src="assets/reciprocal.png" width="50%"/></div>
+</div>
+
+$$
+2 * sign(x) * (A - {A \over |x| + 1})
+$$
+
+## Softdrive
+<div align="center">
+    TODO: im not graphing allat 💀
+</div>
+
+$$
+sign(x) * R \\
+\text{ where } R =
+\begin{cases}
+2x                       ,& \text{ if } 0           \leq |x| \leq {1 \over 2} \\
+\frac{3 - (2 - 3x)^2}{3} ,& \text{ if } {1 \over 2} \lt  |x| \leq {2 \over 3} \\
+A                        ,& \text{ otherwise }
+\end{cases}
+$$
+
+## Tanh2Atanh
+<div align="center">
+    <div><img src="assets/tanh2atanh.png" width="50%"/></div>
+</div>
+
+$$
+sign(x) * R \\
+\text{ where } R =
+\begin{cases}
+A * tanh(2atanh(\frac{2|x|}{A})) & \text{for } x \lt \frac{A}{2} \\
+A                                & \text{otherwise}
+\end{cases}
+$$
